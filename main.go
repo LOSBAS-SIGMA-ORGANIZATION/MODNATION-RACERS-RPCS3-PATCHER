@@ -109,10 +109,10 @@ func main() {
 		scanner.Scan()
 		PresetChose := scanner.Text()
 		if PresetChose == "1" {
-			fmt.Println("Enter a RPCS3 Folder:  ")
+			fmt.Println("Enter the ROOT RPCS3 Folder:  ")
 			scanner.Scan()
 			RPCS3 := scanner.Text()
-			fmt.Println(`Enter a TitleID: 
+			fmt.Println(`Enter a TitleID (!THE DIGIT AND NOT THE TID ITSELF!): 
 			--- PHYSICAL RELEASES ---
 			1: North America (BCUS98167)
 			2: Europe / Australia (BCES00701)
@@ -168,10 +168,10 @@ func main() {
 		// Patch(lala, "BombdServerIP", string(IP), "PlayerConnectServerIP", string(Link))
 
 	} else if ChosedMode == "2" {
-		fmt.Println("Enter a RPCS3 Folder:  ")
+		fmt.Println("Enter the ROOT RPCS3 Folder:  ")
 		scanner.Scan()
 		RPCS3 := scanner.Text()
-		fmt.Println(`Enter a TitleID: 
+		fmt.Println(`Enter a TitleID (!THE DIGIT AND NOT THE TID ITSELF!): 
 			--- PHYSICAL RELEASES ---
 			1: North America (BCUS98167)
 			2: Europe / Australia (BCES00701)
@@ -218,5 +218,7 @@ func main() {
 	} else {
 		print("uhhhh bro?? errorr")
 	}
+	fmt.Println("Press enter to end the program...")
+	fmt.Scanln()
 
 }
